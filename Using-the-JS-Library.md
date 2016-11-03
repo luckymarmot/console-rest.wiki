@@ -84,6 +84,45 @@ converter.set({
 })
 ```
 
+### Best Practices
+A common usage pattern is to convert one source file in multiple formats. It is recommended to use `converter.load` to pre-fetch this, so that each conversion attempt does not reload the content.
+
+```js
+const converter = new ApiFlow()
+converter.set({
+  mode: 'url',
+  url: 'https://api.apis.guru/v2/specs/xkcd.com/1.0.0/swagger.json',
+  source: {
+    format: 'swagger',
+    version: 'v2.0'
+  }
+})
+.load() //loaded once asynchronously
+
+const RAML1Promise = converter.convert({
+  target: {
+    format: 'raml',
+    version: 'v1.0'
+  }
+}) // automatically use the pre-loaded content once it's ready
+
+const Swagger3Promise = converter.convert({
+  target: {
+    format: 'raml',
+    version: 'v3.0'
+  }
+}) // automatically use the pre-loaded content once it's ready
+
+const OverridingPromise = converter.convert({
+  mode: 'url',
+  url: 'https://api.apis.guru/v2/specs/xkcd.com/1.0.0/swagger.json',
+  target: {
+    format: 'raml',
+    version: 'v3.0'
+  }
+}) // does not use the pre-loaded content
+```
+
 ## API Description
 ### Available Methods
 - `set`: a setter to update the internal settings of the converter.
