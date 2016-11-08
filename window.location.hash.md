@@ -17,10 +17,10 @@ For readability purpose, content should always be the last parameter appended to
 
 #### Hash with high amount of information
 ```
-.../#?name=swagger.json&format=swagger&url=http://petstore.swagger.io/v2/swagger.json&origin=paw&content=eyJzd2FnZ2VyIjoiMi4wIiwiaW5mbyI6eyJkZXNjcmlwd...QawWZ%3D
+https://console.rest/#?name=swagger.json&format=swagger&url=http://petstore.swagger.io/v2/swagger.json&origin=paw&content=eyJzd2FnZ2VyIjoiMi4wIiwiaW5mbyI6eyJkZXNjcmlwd...QawWZ%3D
 ```
 
 #### Hash with low amount of information
 ```
-.../#?content=eyJzd2FnZ2VyIjoiMi4wIiwiaW5mbyI6eyJkZXNjcmlwd...QawWZ%3D
+https://console.rest/#?content=eyJzd2FnZ2VyIjoiMi4wIiwiaW5mbyI6eyJkZXNjcmlwd...QawWZ%3D
 ```
