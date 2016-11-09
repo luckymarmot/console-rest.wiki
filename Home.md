@@ -1,5 +1,5 @@
 ### Using Console.REST as a Button
-- [Using the HTML button]()
+- [Using the HTML button](https://github.com/luckymarmot/console-rest/wiki/Using-the-HTML-Button)
 - [Using the Markdown button]()
 
 ### Using Console.REST as a JS Library
